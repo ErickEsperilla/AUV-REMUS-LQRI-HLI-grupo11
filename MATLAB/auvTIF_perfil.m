@@ -1,0 +1,19 @@
+% Universidad Nacional de San Agustin de Arequipa - Ingenieria Electronica.
+function T=auvTIF_perfil(A,P)
+% Estadisticas sin Statistics Toolbox; percentiles interpolados explicitamente.
+nombres={'Preparacion sensores y referencia';'Transaccion USB completa'; ...
+    'Envio writeline (subconjunto USB)';'Espera readline (subconjunto USB)'; ...
+    'Comprobacion rumbo registro y planta';'Dibujo';'Ciclo completo'; ...
+    'Retraso fin respecto al plazo'};
+V={A.preparacion_s,A.idaVuelta_s,A.envio_s,A.lectura_s, ...
+    A.poscomunicacion_s,A.dibujo_s,A.ciclo_s,A.retrasoFin_s};
+M=zeros(numel(V),5);
+for j=1:numel(V)
+    v=sort(V{j}(:));
+    M(j,:)=[mean(v) auvTIF_percentil(v,50) auvTIF_percentil(v,95) ...
+        auvTIF_percentil(v,99) max(v)]*1000;
+end
+T=table(nombres,M(:,1),M(:,2),M(:,3),M(:,4),M(:,5), ...
+    'VariableNames',{'Etapa','Media_ms','P50_ms','P95_ms','P99_ms','Max_ms'});
+fprintf('Plazo objetivo %.1f ms; envio/lectura son partes del USB, no sumarlos dos veces.\n',P.h*1000);
+end

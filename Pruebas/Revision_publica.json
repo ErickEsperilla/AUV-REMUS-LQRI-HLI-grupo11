@@ -1,0 +1,8 @@
+{
+  "cabeceras_y_documentacion_sin_identificadores": true,
+  "matlab_archivos_previos_comparados": 37,
+  "lanzador_Run_algoritmo_igual": true,
+  "cpp_y_python_sin_cambios_de_calculo": true,
+  "cambios_ejecutables_permitidos": "Solo texto de dos anotaciones de Simulink; ninguna ganancia, señal ni operación del controlador cambia.",
+  "evidencia_Run": "Ejecucion completa comunicada por el equipo; capturas USB, HIL, tiempos y reproduccion. No se ejecuta hardware desde esta verificacion local."
+}

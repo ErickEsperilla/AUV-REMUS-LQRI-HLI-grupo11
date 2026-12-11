@@ -1,0 +1,18 @@
+digraph LQRI {
+ graph [rankdir=TB, bgcolor="white", nodesep=0.35, ranksep=0.45, fontname="DejaVu Sans",pad=0.2];
+ node [shape=box,style="rounded,filled",fillcolor="#f5f8fa",fontname="DejaVu Sans",fontsize=12,color="#24475c",margin="0.13,0.08"];
+ edge [fontname="DejaVu Sans",fontsize=10,color="#24475c",arrowsize=0.8];
+ input [label="theta_est - theta_d\nEnvolver con atan2(sin, cos)\ne[k] en [-pi, pi]"];
+ ge [label="Aporte de error\n-Ktheta · e[k]"];
+ q [label="q[k] [rad/s]\nAporte: -Kq · q[k]"];
+ xi [label="Memoria: xi[k]\nUnit Delay / estado C++", fillcolor="#e2eef7"];
+ gi [label="Aporte integral\n-Ki · xi[k]"];
+ sum [label="Orden bruta\ndelta0 + aporte q\n+ aporte e + aporte I"];
+ sat [label="Saturación\n[-L, +L]\ndelta_s[k] [rad]"];
+ aw [label="Bloqueo anti-windup\n(bruta > L y -Ki·e > 0) o\n(bruta < -L y -Ki·e < 0)",fillcolor="#fff1d8"];
+ upd [label="Integral siguiente\nSi bloqueo: xi[k+1] = xi[k]\nSi no: xi[k+1] = xi[k] + h·e[k]"];
+ input -> ge; ge -> sum; q -> sum; xi -> gi; gi -> sum; sum -> sat;
+ input -> aw [label="e[k]"];sum -> aw [label="bruta"];
+ aw -> upd; input -> upd [label="e[k]"]; xi -> upd [label="xi[k]"];
+ upd -> xi [label="para la muestra siguiente",constraint=false];
+}

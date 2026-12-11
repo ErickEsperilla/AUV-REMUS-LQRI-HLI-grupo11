@@ -1,0 +1,25 @@
+{
+  "version": "TIF-HIL-1.1",
+  "nucleo_cpp_pc": {
+    "compilacion_host": "APROBADA",
+    "muestras": 2120,
+    "diferencia_maxima": 1.7763568394002505e-15,
+    "muestras_con_antiwindup": 1883,
+    "duplicados_sin_reintegracion": 58,
+    "sesion_secuencia_nan_reinicio": "APROBADO",
+    "ESP32_ejecutado": false,
+    "Simulink_ejecutado": false
+  },
+  "adaptador_ino_con_perifericos_simulados_pc": "APROBADO",
+  "analisis_sintaxis_matlab": {
+    "estado": "APROBADO",
+    "archivos": 38,
+    "errores": [],
+    "alcance": "Sintaxis; no ejecuta MATLAB ni comprueba sus APIs en tiempo de ejecucion."
+  },
+  "compilacion_sdk_esp32": false,
+  "carga_y_ejecucion_esp32": false,
+  "ejecucion_MATLAB": false,
+  "ejecucion_Simulink": false,
+  "HIL_fisico_y_tiempos_medidos": false
+}

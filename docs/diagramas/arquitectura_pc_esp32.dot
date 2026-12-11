@@ -1,0 +1,24 @@
+digraph HIL {
+ graph [rankdir=TB, bgcolor="white", nodesep=0.36, ranksep=0.55, fontname="DejaVu Sans", fontsize=13, pad=0.2];
+ node [shape=box, style="rounded,filled", fillcolor="#eef4f8", color="#24475c", fontname="DejaVu Sans", fontsize=12, margin="0.14,0.09"];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#24475c", arrowsize=0.8];
+ subgraph cluster_pc {label="COMPUTADORA: simulación y registro"; color="#b2c9d6"; style=rounded;
+   ref [label="Referencia filtrada\ntheta_d [rad]"];
+   tx [label="Construir STEP\nsesión, secuencia\ntheta_d, theta_est, q"];
+   act [label="Actuadores virtuales\nServo, límite angular\ny límite de velocidad"];
+   plant [label="REMUS 6 GDL\n12 estados, RK4\nh = 0.05 s"];
+   sense [label="Sensores virtuales\ny estimador de actitud\ntheta_est [rad], q [rad/s]"];
+   aux [label="Rumbo auxiliar\ny hélice: 1300 rpm"];
+   log [label="Registro de estados,\nórdenes y tiempos\n3D durante o después"];
+   ref -> tx;
+   act -> plant [label="actuación retenida"];
+   plant -> sense [label="estado simulado"];
+   sense -> tx [label="realimentación"];
+   aux -> act [label="timón y RPM"];
+   plant -> log [style=dashed,label="evidencia"];
+ }
+ esp [label="ESP32 FÍSICA\nLQRi de cabeceo\nIntegral + anti-windup", fillcolor="#fff1d8",color="#88652a",penwidth=1.5];
+ tx -> esp [label="USB: STEP"];
+ esp -> act [label="USB: delta_s [rad]"];
+ esp -> log [style=dashed,label="OUT: diagnóstico y tiempo"];
+}

@@ -1,0 +1,6 @@
+function S=auvSL_muestra3D(A,k)
+% Extrae una fila del registro; no recalcula la planta ni las metricas.
+S=struct('t',A.t(k),'x',A.x(k,:)','ref',A.ref(k,:)', ...
+    'est',A.est(k,:)','act',A.act(k,:)','calculos',A.calculos(k,:)', ...
+    'indicadores',A.indicadores(k,:)','holgura',A.holgura(k));
+end

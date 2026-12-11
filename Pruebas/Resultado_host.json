@@ -1,0 +1,10 @@
+{
+  "compilacion_host": "APROBADA",
+  "muestras": 2120,
+  "diferencia_maxima": 1.7763568394002505e-15,
+  "muestras_con_antiwindup": 1883,
+  "duplicados_sin_reintegracion": 58,
+  "sesion_secuencia_nan_reinicio": "APROBADO",
+  "ESP32_ejecutado": false,
+  "Simulink_ejecutado": false
+}

@@ -1,0 +1,4 @@
+Prueba,Muestras,Equivalencia_aprobada,RMSE_cabeceo_deg,Plazos_incumplidos,Plazos_incumplidos_pct,Ciclo_max_ms,Retraso_fin_max_ms,Origen
+A,601,True,0.71886,225,37.4376,183.12,689.08,Transcripcion_captura_equipo_2026-12-11
+B,601,True,0.71886,57,9.4842,156.68,362.45,Transcripcion_captura_equipo_2026-12-11
+C,601,True,0.71886,99,16.4725,180.93,364.49,Transcripcion_captura_equipo_2026-12-11
