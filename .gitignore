@@ -1,0 +1,27 @@
+# Dependencia externa
+MATLAB/MSS_incluido/
+
+# Resultados y modelos generados localmente
+MATLAB/Resultados_*/
+MATLAB/Diseno_calculado/
+MATLAB/slprj/
+MATLAB/*.slx
+MATLAB/*.slxc
+MATLAB/*.slx.autosave
+MATLAB/*.mex*
+
+# Compilacion y archivos temporales
+build/
+*.o
+*.exe
+__pycache__/
+*.pyc
+*.asv
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+
+# Paquetes comprimidos
+*.zip
+*.rar
