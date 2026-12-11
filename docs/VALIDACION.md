@@ -25,11 +25,13 @@ pruebas físicas posteriores del equipo. No etiquetar ese JSON como certificado 
 
 ## Límite de evidencia
 
-Se recibieron capturas y métricas resumidas, no los archivos MAT/CSV originales
-completos. El CSV de resultados publicado es una transcripción identificada,
-no un registro de 601 muestras reconstruido. No se sustituye evidencia ausente
-por señales inventadas. Para auditoría fila por fila, conservar y adjuntar los
-archivos originales de las carpetas Resultados_TIF_HIL de las ejecuciones reales.
+Se recibieron posteriormente los registros originales en Resultados.rar.
+Se incluyen en resultados/registros/ los cuatro HIL, dos pruebas USB y el
+diagnóstico de enlace. Los HIL contienen 601 muestras cada uno; el RMSE y los
+plazos se recalcularon y los CSV se contrastaron con los MAT. Ver
+resultados/LEEME_REGISTROS.md y resultados/Auditoria_registros.json.
+Los CSV resumidos previos se conservan como transcripciones identificadas.
+Esta auditoría de archivos no equivale a una nueva ejecución física.
 
 Ninguna ejecución aprobó todos los plazos de 50 ms; mantener esta limitación en
 el informe. No hay validación experimental de un AUV sumergido físico.

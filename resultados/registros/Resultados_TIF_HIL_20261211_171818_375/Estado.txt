@@ -1,0 +1,3 @@
+Estado: FINALIZADO
+Fallo: 
+Muestras validas: 601

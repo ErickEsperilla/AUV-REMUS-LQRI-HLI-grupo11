@@ -19,5 +19,10 @@ personales; se omite la vista del controlador aislado con nombres y CUI.
 El estado de validación se declara por proceso (núcleo PC, bloques, USB, HIL),
 no como garantía aislada de que cada función auxiliar tenga ensayos unitarios.
 
+Los registros originales de cuatro HIL, dos pruebas USB y un diagnóstico de
+enlace se conservan en resultados/registros/. Se omiten cuatro Preparacion.mat
+previos al ensayo; los registros finales incluyen sus parámetros y referencias.
+La correspondencia y comprobaciones constan en resultados/LEEME_REGISTROS.md.
+
 Los dos esquemas explicativos de docs/diagramas acompañan las figuras nuevas
 del informe. Se incluyen DOT, SVG y PNG para conservar la fuente editable.

@@ -1,0 +1,69 @@
+{
+  "origen": "Resultados.rar aportado por el equipo",
+  "alcance": "Lectura y contraste de registros existentes; no es una nueva ejecucion fisica ni MATLAB.",
+  "resultados": [
+    {
+      "carpeta": "Resultados_TIF_HIL_20261211_054533_504",
+      "muestras": 601,
+      "RMSE_recalculado_deg": 0.7188605594186989,
+      "plazos_incumplidos_recontados": 225,
+      "ciclos_mayores_h_recontados": 53,
+      "diferencia_estado_max": 4.440892098500626e-16,
+      "diferencia_algoritmo_max": 1.3877787807814457e-17,
+      "max_redondeo_csv_mat": 4.973799150320701e-14,
+      "CSV_y_MAT_concordantes": true
+    },
+    {
+      "carpeta": "Resultados_TIF_HIL_20261211_054934_080",
+      "muestras": 601,
+      "RMSE_recalculado_deg": 0.7188605594186989,
+      "plazos_incumplidos_recontados": 57,
+      "ciclos_mayores_h_recontados": 18,
+      "diferencia_estado_max": 4.440892098500626e-16,
+      "diferencia_algoritmo_max": 1.3877787807814457e-17,
+      "max_redondeo_csv_mat": 4.973799150320701e-14,
+      "CSV_y_MAT_concordantes": true
+    },
+    {
+      "carpeta": "Resultados_TIF_HIL_20261211_055023_376",
+      "muestras": 601,
+      "RMSE_recalculado_deg": 0.7188605594186989,
+      "plazos_incumplidos_recontados": 99,
+      "ciclos_mayores_h_recontados": 25,
+      "diferencia_estado_max": 4.440892098500626e-16,
+      "diferencia_algoritmo_max": 1.3877787807814457e-17,
+      "max_redondeo_csv_mat": 4.973799150320701e-14,
+      "CSV_y_MAT_concordantes": true
+    },
+    {
+      "carpeta": "Resultados_TIF_HIL_20261211_171818_375",
+      "muestras": 601,
+      "RMSE_recalculado_deg": 0.7188605594186989,
+      "plazos_incumplidos_recontados": 71,
+      "ciclos_mayores_h_recontados": 7,
+      "diferencia_estado_max": 4.440892098500626e-16,
+      "diferencia_algoritmo_max": 1.3877787807814457e-17,
+      "max_redondeo_csv_mat": 4.973799150320701e-14,
+      "CSV_y_MAT_concordantes": true
+    },
+    {
+      "carpeta": "Resultados_USB_20261211_054509_784",
+      "muestras": 600,
+      "diferencia_9_canales_max": 1.1102230246251565e-16,
+      "bloqueos_integrales": 120,
+      "coincidencia_recalculada": true
+    },
+    {
+      "carpeta": "Resultados_USB_20261211_171756_897",
+      "muestras": 600,
+      "diferencia_9_canales_max": 1.1102230246251565e-16,
+      "bloqueos_integrales": 120,
+      "coincidencia_recalculada": true
+    },
+    {
+      "carpeta": "Resultados_ENLACE_20261211_054455_580",
+      "transacciones": 300,
+      "diferencia_max": 4.16333634234434e-17
+    }
+  ]
+}

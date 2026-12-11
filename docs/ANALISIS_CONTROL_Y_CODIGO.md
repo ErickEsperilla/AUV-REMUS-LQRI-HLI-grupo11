@@ -294,7 +294,8 @@ integral y plazos explican la respuesta, además del RMSE.
 
 No exigir que el RMSE sea exactamente igual al valor redondeado de una captura:
 se debe revisar configuración, precisión de ganancias y equivalencia entre
-implementaciones. No hay nuevas mediciones de hardware dentro de este ZIP.
+implementaciones. Los registros originales aportados por el equipo están en resultados/registros/;
+su revisión no constituye una nueva medición de hardware.
 
 Para la sustentación, mostrar la placa cargada y HELLO, la prueba USB aprobada,
 el ensayo HIL y sus archivos, la respuesta del REMUS y el resumen de plazos.

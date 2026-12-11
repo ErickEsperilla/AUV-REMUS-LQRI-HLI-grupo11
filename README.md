@@ -21,12 +21,12 @@ incumplimientos en sus resultados; no se han eliminado para favorecer una prueba
 | ESP32_LQRi_HIL | Firmware Arduino, núcleo LQRi y protocolo usados en placa. |
 | MATLAB | Diseño, HIL, prueba USB, vista 3D y generadores de los bloques del avance. |
 | Pruebas | Comprobaciones C++ y adaptador con periféricos simulados en PC. |
-| resultados | Resumen transcrito de las tres ejecuciones, con origen identificado. |
+| resultados | Registros originales MAT/CSV, figuras, auditoría y resúmenes identificados. |
 | evidencias | Capturas seleccionadas de las pruebas, sin duplicados de avances. |
 | docs | Dependencias, autoría, alcance de validación e instrucciones. |
 
 No contiene MSS, código de otros proyectos, versiones ESP-IDF antiguas, aliases
-redundantes, ZIPs de avances ni supuestos datos medidos que no fueron recibidos.
+redundantes, ZIPs de avances ni datos inventados.
 
 ## Preparación y prueba
 
@@ -61,9 +61,9 @@ el ensayo con la placa. Los SLX se generan localmente desde el código del proye
 
 ## Evidencia y autoría
 
-Ver docs/VALIDACION.md y docs/AUTORIA_Y_DEPENDENCIAS.md. Las capturas y el CSV de
-resumen son evidencia aportada por el equipo; los MAT/CSV originales completos
-no se recibieron al preparar este repositorio. No se fabrican registros crudos.
+Ver docs/VALIDACION.md y docs/AUTORIA_Y_DEPENDENCIAS.md. Las capturas y los registros originales MAT/CSV
+son evidencia aportada por el equipo. Ver resultados/LEEME_REGISTROS.md para
+identificar cada ejecución y su auditoría; no se fabrican registros crudos.
 
 Las dependencias y el modelo hidrodinámico tienen autoría externa. El control
 LQRi utiliza un método conocido; el aporte de este proyecto es su diseño para
@@ -87,5 +87,6 @@ controlador aislado se omite porque muestra identificadores personales.
 La ejecución desde Run aportada por el equipo terminó en 30 s virtuales y aprobó
 equivalencia. Conservó incumplimientos temporales (11.8136 % de las muestras).
 Ver resultados/perfil_Run_2026-12-11.csv y evidencias/capturas/run_*.webp.
-Los archivos MAT/CSV originales no están incluidos; los CSV de este repositorio
-son transcripciones identificadas, no registros reconstruidos.
+Los MAT/CSV originales se conservan en resultados/registros/. Los dos CSV de
+resumen previos siguen identificados como transcripciones. La auditoría confirma
+71 plazos incumplidos y RMSE de 0.7188605594186989 grados en el HIL desde Run.

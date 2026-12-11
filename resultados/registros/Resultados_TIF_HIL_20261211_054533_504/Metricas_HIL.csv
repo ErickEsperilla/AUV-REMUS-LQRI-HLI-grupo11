@@ -1,0 +1,2 @@
+Periodo_objetivo_s,Muestras_validas,Ensayo_completo,Duracion_fisica_s,RMSE_HIL_cabeceo_deg,RMSE_MATLAB_cabeceo_deg,Holgura_min_m,Dif_algoritmo_max,Dif_estado_unidades_mixtas,Equivalencia_aprobada,Ritmo_fisico_solicitado,Plazos_incumplidos,Plazos_cumplidos,Calculo_ESP32_max_us,Ida_vuelta_max_s,Ciclo_max_s,Retraso_fin_max_s,Reintentos_totales,Ciclos_mayores_que_h,Muestras_con_plazo_incumplido_pct
+0.05,601,1,30.0241005,0.718860559418699,0.718860559418699,1.56756797664876,1.38777878078145e-17,4.44089209850063e-16,1,1,225,0,96,0.1813783,0.1831151,0.6890782,0,53,37.4376039933444
